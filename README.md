@@ -39,6 +39,17 @@ Complete schematic in PDF document can be viewed [here](docs/SOM_Schematic.pdf)
 
 ![SOM_MODULE Image](images/stackup.PNG)
 
+**PCB calculated track widths for 50 ohm single ended tracks**
+
+![SOM_MODULE Image](images/imp_50ohm_SE.PNG)
+
+**PCB calculated track widths for 90 ohm differential tracks**
+
+![SOM_MODULE Image](images/imp_90ohm.PNG)
+
+**PCB calculated track widths for 100 ohm differential tracks**
+
+![SOM_MODULE Image](images/imp_100ohm.PNG)
 
 
 
