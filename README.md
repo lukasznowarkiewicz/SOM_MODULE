@@ -1,5 +1,8 @@
 ## SOM Module based on Rockchip RK3399
 
+![SOM_MODULE Image](images/1.PNG)
+
+
 **Table of Contents:**
 
 * Introduction: #introduction
