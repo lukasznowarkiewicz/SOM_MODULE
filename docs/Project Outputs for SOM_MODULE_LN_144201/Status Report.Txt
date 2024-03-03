@@ -1,0 +1,30 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [SOM_MODULE_LN_144201.PrjPcb]
+   Generated File[SOM.GTO]
+   Generated File[SOM.GTP]
+   Generated File[SOM.GTS]
+   Generated File[SOM.GTL]
+   Generated File[SOM.GP1]
+   Generated File[SOM.GP2]
+   Generated File[SOM.GP3]
+   Generated File[SOM.GP4]
+   Generated File[SOM.G1]
+   Generated File[SOM.GP5]
+   Generated File[SOM.G2]
+   Generated File[SOM.GP6]
+   Generated File[SOM.G3]
+   Generated File[SOM.GP7]
+   Generated File[SOM.GBL]
+   Generated File[SOM.GBS]
+   Generated File[SOM.GBP]
+   Generated File[SOM.GBO]
+   Generated File[SOM.GM]
+   Generated File[SOM.EXTREP]
+   Generated File[SOM.REP]
+
+
+Files Generated   : 21
+Documents Printed : 0
+
+Finished Output Generation At 12:19:07 On 23/05/2023
