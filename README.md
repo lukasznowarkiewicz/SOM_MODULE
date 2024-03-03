@@ -2,8 +2,14 @@
 
 ![SOM_MODULE Image](images/1.PNG)
 
+**Table of Contents:**
 
-**Introduction**
+* Introduction: #introduction
+* Schematic Diagram: #schematic-diagram
+* Printed Circuit Board Description: #pcb-description
+* Bill of Materials: #bom
+
+###**Introduction**
 
 This document presents the project completed as part of a course at the Poznań University of Technology. The goal was to create a System-on-Module (SOM) compatible with the FriendlyElec Development Kit SOM-RK3399.
 
@@ -12,11 +18,11 @@ The project was a "go big or go home" approach, aiming to push the boundaries of
 The initial plan was to manufacture the PCB and fully assemble it. Although I have experience in soldering BGA packages, I was aware of the technological challenges and costs associated with assembling such a complex module. Considering these factors, as well as the priority placed on learning Altium Designer, I decided to focus on the conceptual phase of the project.
 
 
-**Schematic Diagram**
+###**Schematic Diagram**
 
-Complete schematic in PDF document can be viewed [here](docs/"SOM Schematic.pdf")
+Complete schematic in PDF document can be viewed [here](docs/SOM Schematic.pdf)
 
-**Printed Circuit Board Description**
+###**Printed Circuit Board Description**
 
 This section should describe:
 
@@ -27,7 +33,7 @@ This section should describe:
 * Test point markings
 * Assembly guidelines
 
-**Bill of Materials**
+###**Bill of Materials**
 
 Complete bill of material is available to download [here](docs/SOM_MODULE_LN_144201_BOM.csv)
 
